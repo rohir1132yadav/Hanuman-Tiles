@@ -1,9 +1,9 @@
 export default function Gallery() {
   const images = [
     "/tiles/tile1.jpg",
-    "/tiles/tile2.jpg",
-    "/tiles/tile3.jpg",
-    "/tiles/tile4.jpg",
+    "/tiles/tile2.jpeg",
+    "/tiles/tile3.jpeg",
+    "/tiles/tile4.jpeg",
   ];
 
   return (
