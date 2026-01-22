@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <div className="bg-slate-900 text-white p-10 md:p-20 text-center">
       <h1 className="text-4xl md:text-5xl font-bold text-orange-500">
-        Hanuman Tiles 
+        Hanuman Tiles
       </h1>
       <p className="mt-4 text-lg">
         Premium Tiles for Home, Office & Bathroom
